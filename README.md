@@ -1,4 +1,4 @@
-```markdown
+
 # AI Financial Advisor Chatbot
 
 ## Project Overview
